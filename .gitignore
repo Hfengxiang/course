@@ -1,0 +1,34 @@
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# Build outputs
+build/
+out/
+*.class
+*.jar
+*.apk
+*.aab
+
+# Logs
+*.log
+
+# Large files (split into chunks, originals ignored)
+course/07.Kotlin基础/07-1.Kotlin 基础 - 高杰.mp4
+course/08.Kotlin进阶/08-1Kotlin 进阶 - 高杰.mp4
+
+# Temp files
+*.tmp
+*.temp
+~$*
+
+# Chunk files (each in separate repo)
+*.part_*
